@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+build/
+dist/
+sheets/
+background_plate.png
+*.spec.bak
